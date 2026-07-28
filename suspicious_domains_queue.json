@@ -1,0 +1,5 @@
+{"domain": "sbi-kyc-verification-portal.online", "detection_reason": "Exact/Combo Match: 'sbi'", "seen_at": "2026-07-28T19:02:40.001121"}
+{"domain": "flipkart-offer-claim.tech", "detection_reason": "Exact/Combo Match: 'flipkart'", "seen_at": "2026-07-28T19:02:40.001924"}
+{"domain": "paytm-loging-update.site", "detection_reason": "Typosquat Match: 'paytm-loging' near 'paytm'", "seen_at": "2026-07-28T19:02:40.002789"}
+{"domain": "amazn-support-security.xyz", "detection_reason": "Typosquat Match: 'amazn' near 'amazon'", "seen_at": "2026-07-28T19:02:40.003618"}
+{"domain": "google.com", "detection_reason": "Exact/Combo Match: 'google'", "seen_at": "2026-07-28T19:02:40.004363"}

@@ -1,0 +1,77 @@
+[
+  {
+    "domain": "sbi-kyc-verification-portal.online",
+    "detection_reason": "Exact/Combo Match: 'sbi'",
+    "ip_address": "Unresolved / Offline",
+    "http_status": {
+      "url": "http://sbi-kyc-verification-portal.online",
+      "status_code": null,
+      "is_live": false
+    },
+    "whois": {
+      "registrar": "Unknown",
+      "creation_date": "Unknown"
+    },
+    "analyzed_at": "2026-07-28T19:21:07.655320"
+  },
+  {
+    "domain": "flipkart-offer-claim.tech",
+    "detection_reason": "Exact/Combo Match: 'flipkart'",
+    "ip_address": "Unresolved / Offline",
+    "http_status": {
+      "url": "http://flipkart-offer-claim.tech",
+      "status_code": null,
+      "is_live": false
+    },
+    "whois": {
+      "registrar": "Unknown",
+      "creation_date": "Unknown"
+    },
+    "analyzed_at": "2026-07-28T19:21:09.110076"
+  },
+  {
+    "domain": "paytm-loging-update.site",
+    "detection_reason": "Typosquat Match: 'paytm-loging' near 'paytm'",
+    "ip_address": "Unresolved / Offline",
+    "http_status": {
+      "url": "http://paytm-loging-update.site",
+      "status_code": null,
+      "is_live": false
+    },
+    "whois": {
+      "registrar": "Unknown",
+      "creation_date": "Unknown"
+    },
+    "analyzed_at": "2026-07-28T19:21:09.673568"
+  },
+  {
+    "domain": "amazn-support-security.xyz",
+    "detection_reason": "Typosquat Match: 'amazn' near 'amazon'",
+    "ip_address": "Unresolved / Offline",
+    "http_status": {
+      "url": "http://amazn-support-security.xyz",
+      "status_code": null,
+      "is_live": false
+    },
+    "whois": {
+      "registrar": "Unknown",
+      "creation_date": "Unknown"
+    },
+    "analyzed_at": "2026-07-28T19:21:11.003134"
+  },
+  {
+    "domain": "google.com",
+    "detection_reason": "Exact/Combo Match: 'google'",
+    "ip_address": "142.251.220.110",
+    "http_status": {
+      "url": "https://google.com",
+      "status_code": 200,
+      "is_live": true
+    },
+    "whois": {
+      "registrar": "MarkMonitor, Inc.",
+      "creation_date": "1997-09-15 04:00:00+00:00"
+    },
+    "analyzed_at": "2026-07-28T19:21:13.260576"
+  }
+]

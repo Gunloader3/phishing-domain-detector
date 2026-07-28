@@ -1,0 +1,6 @@
+Domain,Risk Score,Severity,Risk Factors
+sbi-kyc-verification-portal.online,25,LOW,Exact brand match (+35); Offline DNS (-10)
+flipkart-offer-claim.tech,25,LOW,Exact brand match (+35); Offline DNS (-10)
+paytm-loging-update.site,20,LOW,Typosquat/CT Match (+30); Offline DNS (-10)
+amazn-support-security.xyz,20,LOW,Typosquat/CT Match (+30); Offline DNS (-10)
+google.com,100,CRITICAL / HIGH,Exact brand match (+35); Active DNS (+20); HTTP Server Active (200) (+25); Registered Domain Record (+20)

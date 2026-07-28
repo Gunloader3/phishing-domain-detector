@@ -1,0 +1,49 @@
+[
+  {
+    "domain": "sbi-kyc-verification-portal.online",
+    "risk_score": 25,
+    "severity": "LOW",
+    "risk_factors": [
+      "Exact brand match (+35)",
+      "Offline DNS (-10)"
+    ]
+  },
+  {
+    "domain": "flipkart-offer-claim.tech",
+    "risk_score": 25,
+    "severity": "LOW",
+    "risk_factors": [
+      "Exact brand match (+35)",
+      "Offline DNS (-10)"
+    ]
+  },
+  {
+    "domain": "paytm-loging-update.site",
+    "risk_score": 20,
+    "severity": "LOW",
+    "risk_factors": [
+      "Typosquat/CT Match (+30)",
+      "Offline DNS (-10)"
+    ]
+  },
+  {
+    "domain": "amazn-support-security.xyz",
+    "risk_score": 20,
+    "severity": "LOW",
+    "risk_factors": [
+      "Typosquat/CT Match (+30)",
+      "Offline DNS (-10)"
+    ]
+  },
+  {
+    "domain": "google.com",
+    "risk_score": 100,
+    "severity": "CRITICAL / HIGH",
+    "risk_factors": [
+      "Exact brand match (+35)",
+      "Active DNS (+20)",
+      "HTTP Server Active (200) (+25)",
+      "Registered Domain Record (+20)"
+    ]
+  }
+]
